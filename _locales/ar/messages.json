@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "منتقي الألوان والقطارة — كاشف ألوان HEX RGB HSL",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "أداة لانتقاء أي لون HEX أو RGB أو HSL من الشاشة أو الصور. استخرج لوحات الألوان وتحقق من تباين WCAG.",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "منتقي الألوان — HEX و RGB و HSL",
+    "description": "Toolbar icon tooltip."
+  }
+}

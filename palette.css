@@ -1,0 +1,70 @@
+/* Full-page styles for the Palette Extractor (palette.html) */
+body.page {
+  width: auto;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 640px;
+}
+
+.page header { margin-bottom: 20px; text-align: center; }
+.page header h1 { font-size: 22px; margin-bottom: 6px; }
+.sub { font-size: 13px; color: var(--muted); }
+
+/* Drop zone */
+.dropzone {
+  border: 2px dashed var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  padding: 36px 20px;
+  text-align: center;
+  transition: border-color 0.15s, background 0.15s;
+}
+.dropzone.dragover {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+.dz-icon { font-size: 36px; margin-bottom: 10px; }
+.dz-title { font-size: 15px; font-weight: 600; }
+.dz-or { font-size: 12px; color: var(--muted); margin: 10px 0; }
+.dz-hint { font-size: 11px; color: var(--muted); margin-top: 12px; }
+.upload-btn { display: inline-block; width: auto; padding: 10px 20px; }
+
+.status { margin: 16px 0; text-align: center; font-size: 13px; color: var(--muted); }
+.status.error { color: var(--bad); }
+
+.count-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 18px 0;
+  font-size: 13px;
+}
+.count-row select {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.work { margin-top: 10px; }
+.page .preview {
+  width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  background: var(--surface);
+  margin-bottom: 18px;
+}
+.page .palette {
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+}
+.page .pal-color { height: 70px; }
+.page .pal-hex { font-size: 12px; padding: 8px 0; }

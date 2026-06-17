@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Picker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>🎨 Color Picker & Detector</h1>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="picker">💧 Picker</button>
+    <button class="tab" data-tab="palette">🖼️ Palette</button>
+    <button class="tab" data-tab="contrast">🌗 Contrast</button>
+    <button class="tab" data-tab="convert">✍️ Convert</button>
+  </nav>
+
+  <main>
+    <!-- ============ PICKER TAB ============ -->
+    <section id="tab-picker" class="tab-panel active">
+      <button id="pickBtn" class="pick-btn">
+        <span class="dropper-icon">💧</span> Pick a Color
+      </button>
+      <p id="unsupported" class="unsupported hidden">
+        EyeDropper not supported. Use Chrome/Edge 95+.
+      </p>
+
+      <div id="result" class="result hidden">
+        <div id="swatch" class="swatch"></div>
+        <div class="values">
+          <div class="value-row"><span class="label">HEX</span><span class="val" id="hexVal">#000000</span><button class="copy-btn" data-target="hexVal">📋</button></div>
+          <div class="value-row"><span class="label">RGB</span><span class="val" id="rgbVal">rgb(0,0,0)</span><button class="copy-btn" data-target="rgbVal">📋</button></div>
+          <div class="value-row"><span class="label">HSL</span><span class="val" id="hslVal">hsl(0,0%,0%)</span><button class="copy-btn" data-target="hslVal">📋</button></div>
+        </div>
+      </div>
+
+      <div class="history-section">
+        <div class="history-header">
+          <h2>Recent</h2>
+          <button id="clearBtn" class="clear-btn hidden">Clear</button>
+        </div>
+        <div id="history" class="history"></div>
+      </div>
+    </section>
+
+    <!-- ============ PALETTE TAB ============ -->
+    <section id="tab-palette" class="tab-panel">
+      <button id="openPaletteBtn" class="upload-btn">🖼️ Open Palette Tool ↗</button>
+      <p class="hint">Image se dominant colors nikaalo. Full tab me khulega (reliable upload + drag &amp; drop + paste).</p>
+      <p id="palStatus" class="conv-error hidden"></p>
+      <img id="preview" class="preview hidden" alt="preview" />
+      <div id="palette" class="palette"></div>
+    </section>
+
+    <!-- ============ CONTRAST TAB ============ -->
+    <section id="tab-contrast" class="tab-panel">
+      <div class="contrast-inputs">
+        <div class="ci">
+          <span class="label">Text</span>
+          <input type="color" id="fgColor" value="#ffffff" />
+          <input type="text" id="fgHex" value="#FFFFFF" class="hex-input" maxlength="7" />
+        </div>
+        <div class="ci">
+          <span class="label">BG</span>
+          <input type="color" id="bgColor" value="#7c5cff" />
+          <input type="text" id="bgHex" value="#7C5CFF" class="hex-input" maxlength="7" />
+        </div>
+      </div>
+
+      <div id="contrastPreview" class="contrast-preview">Aa Bb Cc — Sample Text</div>
+
+      <div class="ratio-box">
+        <span class="ratio-num" id="ratioNum">4.5</span>
+        <span class="ratio-label">contrast ratio</span>
+      </div>
+
+      <div class="grades">
+        <div class="grade" id="gradeAANormal"><span>AA Normal</span><b>—</b></div>
+        <div class="grade" id="gradeAAANormal"><span>AAA Normal</span><b>—</b></div>
+        <div class="grade" id="gradeAALarge"><span>AA Large</span><b>—</b></div>
+        <div class="grade" id="gradeAAALarge"><span>AAA Large</span><b>—</b></div>
+      </div>
+    </section>
+
+    <!-- ============ CONVERT TAB ============ -->
+    <section id="tab-convert" class="tab-panel">
+      <p class="hint">Koi bhi color type karo (HEX, rgb(), ya color name).</p>
+      <input type="text" id="convInput" class="conv-input" placeholder="#7c5cff  /  rgb(124,92,255)  /  tomato" />
+      <div id="convResult" class="result hidden">
+        <div id="convSwatch" class="swatch"></div>
+        <div class="values">
+          <div class="value-row"><span class="label">HEX</span><span class="val" id="convHex">#000000</span><button class="copy-btn" data-target="convHex">📋</button></div>
+          <div class="value-row"><span class="label">RGB</span><span class="val" id="convRgb">rgb(0,0,0)</span><button class="copy-btn" data-target="convRgb">📋</button></div>
+          <div class="value-row"><span class="label">HSL</span><span class="val" id="convHsl">hsl(0,0%,0%)</span><button class="copy-btn" data-target="convHsl">📋</button></div>
+        </div>
+      </div>
+      <p id="convError" class="conv-error hidden">Invalid color. Try #7c5cff or rgb(...)</p>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <canvas id="workCanvas" hidden></canvas>
+  <script src="popup.js"></script>
+</body>
+</html>

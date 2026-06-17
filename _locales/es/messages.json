@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "Selector de Color y Cuentagotas — Detector HEX RGB HSL",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "Selector de color y cuentagotas: captura colores HEX, RGB o HSL de la pantalla o imágenes. Extrae paletas y revisa contraste WCAG.",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "Selector de color — HEX, RGB y HSL",
+    "description": "Toolbar icon tooltip."
+  }
+}

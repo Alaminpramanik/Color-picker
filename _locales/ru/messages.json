@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "Пипетка и палитра цветов — детектор HEX RGB HSL",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "Пипетка для выбора любого цвета HEX, RGB или HSL с экрана или изображений. Извлекайте палитры и проверяйте контраст WCAG.",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "Палитра цветов — HEX, RGB, HSL",
+    "description": "Toolbar icon tooltip."
+  }
+}

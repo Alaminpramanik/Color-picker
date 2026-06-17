@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "Color Picker & Eyedropper — HEX RGB HSL Color Detector",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "Color picker & eyedropper to grab any HEX, RGB or HSL color from screen or images. Extract palettes & check WCAG contrast.",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "Color Picker — pick HEX, RGB & HSL colors",
+    "description": "Toolbar icon tooltip."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "कलर पिकर और आईड्रॉपर — HEX RGB HSL कलर डिटेक्टर",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "स्क्रीन या इमेज से कोई भी HEX, RGB या HSL कलर चुनें। कलर पैलेट निकालें और WCAG कंट्रास्ट जांचें।",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "कलर पिकर — HEX, RGB और HSL चुनें",
+    "description": "Toolbar icon tooltip."
+  }
+}

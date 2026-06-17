@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "কালার পিকার ও আইড্রপার — HEX RGB HSL কালার ডিটেক্টর",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "স্ক্রিন বা ছবি থেকে যেকোনো HEX, RGB বা HSL কালার নিন। কালার প্যালেট বের করুন ও WCAG কনট্রাস্ট যাচাই করুন।",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "কালার পিকার — HEX, RGB ও HSL নিন",
+    "description": "Toolbar icon tooltip."
+  }
+}

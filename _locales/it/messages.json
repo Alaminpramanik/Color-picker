@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "Selettore Colore e Contagocce — Rilevatore HEX RGB HSL",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "Selettore colore e contagocce: cattura colori HEX, RGB o HSL da schermo o immagini. Estrai palette e verifica il contrasto WCAG.",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "Selettore colore — HEX, RGB e HSL",
+    "description": "Toolbar icon tooltip."
+  }
+}

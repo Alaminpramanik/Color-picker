@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "Renk Seçici ve Damlalık — HEX RGB HSL Renk Dedektörü",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "Ekrandan veya görsellerden HEX, RGB ya da HSL renk seçin. Renk paleti çıkarın ve WCAG kontrastını kontrol edin.",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "Renk Seçici — HEX, RGB ve HSL",
+    "description": "Toolbar icon tooltip."
+  }
+}

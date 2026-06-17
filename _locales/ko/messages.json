@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "컬러 피커 & 스포이드 — HEX RGB HSL 색상 추출기",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "화면이나 이미지에서 HEX, RGB, HSL 색상을 추출하는 컬러 피커 & 스포이드. 팔레트 추출과 WCAG 대비 검사 지원.",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "컬러 피커 — HEX, RGB, HSL",
+    "description": "Toolbar icon tooltip."
+  }
+}

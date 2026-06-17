@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "Chọn Màu & Ống Hút Màu — Bộ dò màu HEX RGB HSL",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "Công cụ chọn màu và ống hút màu lấy mọi mã màu HEX, RGB hoặc HSL từ màn hình hay hình ảnh. Trích bảng màu, kiểm tra tương phản WCAG.",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "Chọn màu — HEX, RGB và HSL",
+    "description": "Toolbar icon tooltip."
+  }
+}

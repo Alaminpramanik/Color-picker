@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "取色器和吸管工具 — HEX RGB HSL 颜色检测器",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "取色器和吸管工具，从屏幕或图片获取任意 HEX、RGB、HSL 颜色，提取调色板并检测 WCAG 对比度。",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "取色器 — HEX、RGB、HSL",
+    "description": "Toolbar icon tooltip."
+  }
+}

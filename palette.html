@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palette Extractor — Color Picker</title>
+  <link rel="stylesheet" href="popup.css" />
+  <link rel="stylesheet" href="palette.css" />
+</head>
+<body class="page">
+  <div class="container">
+    <header>
+      <h1>🖼️ Palette Extractor</h1>
+      <p class="sub">Image se dominant colors nikaalo. Drag &amp; drop, paste (Ctrl+V) ya file choose karo.</p>
+    </header>
+
+    <div id="dropzone" class="dropzone">
+      <div class="dz-inner">
+        <div class="dz-icon">📁</div>
+        <p class="dz-title">Drop an image here</p>
+        <p class="dz-or">or</p>
+        <label for="imgInput" class="upload-btn">Choose an image</label>
+        <input type="file" id="imgInput" accept="image/*" hidden />
+        <p class="dz-hint">You can also paste (Ctrl+V) a copied image</p>
+      </div>
+    </div>
+
+    <p id="palStatus" class="status hidden"></p>
+
+    <div class="count-row hidden" id="countRow">
+      <label for="countSel">Colors:</label>
+      <select id="countSel">
+        <option value="5">5</option>
+        <option value="9" selected>9</option>
+        <option value="12">12</option>
+        <option value="16">16</option>
+        <option value="24">24</option>
+      </select>
+    </div>
+
+    <div class="work hidden" id="work">
+      <img id="preview" class="preview" alt="preview" />
+      <div id="palette" class="palette"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <canvas id="workCanvas" hidden></canvas>
+  <script src="palette.js"></script>
+</body>
+</html>

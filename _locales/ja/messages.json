@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "カラーピッカー＆スポイト — HEX RGB HSL カラー検出",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "画面や画像から HEX・RGB・HSL の色を取得できるカラーピッカー＆スポイト。パレット抽出と WCAG コントラスト確認も可能。",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "カラーピッカー — HEX, RGB, HSL",
+    "description": "Toolbar icon tooltip."
+  }
+}

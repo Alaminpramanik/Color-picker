@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "Sélecteur de Couleur & Pipette — Détecteur HEX RGB HSL",
+    "description": "Extension name (Chrome Web Store + toolbar)."
+  },
+  "appDescription": {
+    "message": "Pipette et sélecteur de couleur : capturez toute couleur HEX, RGB ou HSL à l'écran ou en image. Extrayez palettes et contraste WCAG.",
+    "description": "Store summary, SEO description (<=132 chars)."
+  },
+  "actionTitle": {
+    "message": "Sélecteur de couleur — HEX, RGB, HSL",
+    "description": "Toolbar icon tooltip."
+  }
+}
